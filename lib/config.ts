@@ -7,15 +7,15 @@ export const CREATE_SESSION_ENDPOINT = "/api/create-session";
 
 export const STARTER_PROMPTS: StartScreenPrompt[] = [
   {
-    label: "What can you do?",
-    prompt: "What can you do?",
+    label: "Which grips are best for my riding style?",
+    prompt: "Which grips are best for my riding style?",
     icon: "circle-question",
   },
 ];
 
 export const PLACEHOLDER_INPUT = "Ask anything...";
 
-export const GREETING = "How can I help you today?";
+export const GREETING = "I’m the AMS GripFinder — I’ll help you find the perfect grips for your bike and riding style.";
 
 export const getThemeConfig = (theme: ColorScheme): ThemeOption => ({
   color: {
